@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "host": "",
+  "port": 10001,
+  "index": 0,
+  "key": "234181402307",
+  "count": 919725,
+  "source": "register",
+  "tag": "active,passive,register",
+  "update": "all",
+  "countType": "comment",
+  "verify_host": "154.221.18.62:10080",
+  "device_server": {
+    "host": "154.221.18.62",
+    "port": 10071,
+    "index": 1
+  },
+  "sid_server": {
+    "host": "154.221.18.62",
+    "port": 10071,
+    "index": 1
+  },
+  "comment_server": {
+    "host": "154.221.18.62",
+    "port": 10060,
+    "index": 1
+  }
+}

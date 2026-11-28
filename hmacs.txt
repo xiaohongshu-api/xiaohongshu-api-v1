@@ -1,0 +1,295 @@
+{
+    "enabled": true,
+    "tag": "hmac",
+    "count": 72,
+    "hmacs": [
+        {
+            "deviceId": "4241c9d9-c4ff-3c47-9cfd-67646bbd900c",
+            "hmac": "VHRiIrXmcudaHDYxnTdm3deta1wnV8dAldpHOfTj7+pIW5PNBU+dBt8sLVJWlOIw0oTVgYUAH42ZW0ff44Q/K6FObAcJn3JDHyPArarQzX8rJ1+9n7jZxwNjPEquNqgE"
+        },
+        {
+            "deviceId": "b7820ff0-a12b-39e9-b3a8-58ca38e7f805",
+            "hmac": "X3Fy8+ScrblAvyEgj1KW2qqbDcXCzg7lTcv03yrM40NHgzPJ8MXRRqrWwy3zVHNsf/3U3ymGX8yl5hF3uwcx3meAy81MFyrM5wOW1aJunpgEfLURgzi0FluNwSzQBWkZ"
+        },
+        {
+            "deviceId": "992cd471-d0e2-3a0e-85b2-80b760c4a180",
+            "hmac": "pwNboVoZgHAw7CGFnlrmv7pNbKkEuTSnBujXPaizm99/qEeGxXcgP64K1ykOHYfgO993i82gxG0sQmNorALQWm8cJG04UpI+zc9UvAWaL+EnJJvwfb8NPKlIP71d0emP"
+        },
+        {
+            "deviceId": "0a46b02d-c9ed-3563-a82c-1d108648dfb4",
+            "hmac": "eRDRpOUMkHd80B+bBSEaK8Q5E0niBxudJjend73QCwmmtY0q1onhWuiz+d6UXy4lkssf2S7/EADfvnDhBLpufDKAZ1qnNVitXoGFl743ONWQktfwa8BYil7/8mH3OmK/"
+        },
+        {
+            "deviceId": "20fbffa8-9ed4-3472-96a3-4cdf3499505c",
+            "hmac": "vO0DNDfw9CUZLfTvYXUvsK+PSnyVqgynJ9xeSY4JPv9CgjuxI/ZzBsPw7W1Nct9jM1W0GQLwlEspddXf016VJIuK2KC0Prtia8+KPNRFiEilbfS3axDdC4qsOq3DUaZ9"
+        },
+        {
+            "deviceId": "23ceba1b-5a35-38fd-903c-4aee079dd8a6",
+            "hmac": "V02vMB0AFxDtzvbdw8uDVmT3+8jFmWaY5CjuCm6N1udu/7znR8FGgVRtbBSTP5qb6dHbxGuPPbhYIBN/D+QRYI6pWffWsiFUTdAkL039LC5kPFWFccfRQE9YSmvKrquv"
+        },
+        {
+            "deviceId": "c01aef9e-3d70-32ce-9a19-22def620ef2c",
+            "hmac": "Harl5HwBaJcEua3C77gjIYM/2XuaSa2SLjQhq/3pYm2lFEz+cf44E794jFWreKlWt1iM0Wrq1Pr9moQ4qlPXOkjV92+RzrfgXZsJbA6gpsp4QaQfGtso81pxoHsJU8Dx"
+        },
+        {
+            "deviceId": "cc77f60c-4631-31d0-ae1e-7f1bd77e585a",
+            "hmac": "O4T98eMjthyMY0WH/vOqVqiATFDEFyvJ+NlbpoooGUnuGD7dmzvJGsG4u9zcxNN3Duky+MHuR8LyKp1asMFFVjI6yLgVFSsHV9/siq0kw20B1lefLPHjnZnM/t1GeG8Z"
+        },
+        {
+            "deviceId": "8da4846f-961d-3b96-8c8b-80e2d31e5f42",
+            "hmac": "d9XszJtT6YwsgcKQsjlqZ6wmhArgYr7B8l0wO6XXcmgR6/cOOSU3r0Cj0wTkbUJI4woOfj8uI7AaEws+UEzaFVFIJ+x/L/SsYpuoFig5fn6nKDpiZ700HIneQxcN+kSX"
+        },
+        {
+            "deviceId": "5460ba60-321a-3cdb-a126-b56dbe182ac7",
+            "hmac": "P75sSrezrr6THVnjtLuBjmUBf/BJlA1bqdQxKKZsCe4JRVQi9c0+oCdLmc5a7lyze7chdwTjWfCVRY2oLnzoMUtPhLnPRRAcSRYziY1hPCcMXI1H8AlSWgh9CMye1ajz"
+        },
+        {
+            "deviceId": "fab66b27-450c-3c8b-8ea8-69e70245176b",
+            "hmac": "aX/bKK4MvPljCzXMf1CZXNmYkwpPVbqkpw3XnwqYXF5C1kzM1bziNokrlZQp6pQZBTIv9wM4AUNXR6n9W9/F6a+UISGWVY1RAQ95aamiNmRhC8xbht/LQ1yq/kOrSrtd"
+        },
+        {
+            "deviceId": "84ff1382-485e-33df-b384-13fb8d196af3",
+            "hmac": "0UfaaxLD2ySa94MoNzchBDTqGOmM8psjrMWCqtZaob17rwDbAHjufUGp9beu9boD4Tnl9ZEbfRBhRkDjb4QRuqOL9cYkj5wJtHdNO97N2hqjNOlleck3bmtUBqrk8xt2"
+        },
+        {
+            "deviceId": "e79f4398-6622-3441-80ea-77a48d662a6d",
+            "hmac": "NlHHgt3tMN/ckfTTiTKu3yAgqm9sBvYW/6iYOP1RXwD++fdZ5WJFBN3wZI02SANf2CYA3/U628hqA/zpbaBX3NWtwWmyG+lPPxXrjSZvj/VlRKBfE/fbK/4WxGk7J0Dl"
+        },
+        {
+            "deviceId": "5676525b-a800-3342-aa32-6d52d7c274be",
+            "hmac": "8IujJRv5zCZoqRQWrB6rAWsTv4x3Yu1h4xZR98sYnE2kAyc6hYQBZfRAb8wEMteNWdaE3fQyYemjvlhnlhxU5vFmfWlMtXDyVgaXOvYq1jKWaQt5WJ7rRVUFx+HJxvDQ"
+        },
+        {
+            "deviceId": "5db20de6-7600-3c71-b472-0372c171a3e8",
+            "hmac": "E4alUypIfc9urIpDkO8gqpwRw3gO87d6WSk1y2zw2U0PYTQpRJIxQA6mhPZcS+Fh80s22BUPygVEJNyb74o/Sgvrx2zRDlqRkgFV/6BtLqJK2AthO6R3Ry8TrHlfcMPD"
+        },
+        {
+            "deviceId": "251873f9-fbc2-3929-867e-c52e38f563a7",
+            "hmac": "D6fUDK4UitFl/yHZa8Z657vNLNWiJjItamMskOKpdF8QPf7609aq9adFoElJvcx8QDoRAPbM6GO+Vb7Ekat9qmWzl5ePJcuzSIhqK4+0KJXHuzU5QUMF/nl9jOXQ1svf"
+        },
+        {
+            "deviceId": "f00db24d-da6f-3400-aa6d-2d6a9fdd5228",
+            "hmac": "nZ9dm1uGEhQEDxmlantXy+bZKXkqSM1QnQP6/miyDJtON2a3HyKOJf29CgTxti8P/9iV7JPPtai0nbuu8wbqSbBEa6PwI2dsWr94/j28edPuZs0SEXlLayazQBsZ3Bra"
+        },
+        {
+            "deviceId": "46bd9b8a-da79-3d3f-a5a9-a6d5768055bb",
+            "hmac": "yUnIwywN7eY5i7eOIu8l9pVobG6zGZx4z+8O5MwP5TV23xw48XmQa/Sb7PJpCU2C6X/zJDjBGMQusDbR48iFvlQG2t69/SsdykB9iEy/HeV43bZU0rQqLcx1vh79ciu7"
+        },
+        {
+            "deviceId": "14515573-b266-37f4-9e2b-d4d379d77fe0",
+            "hmac": "TR4mIsekwy7hy7p4BfYzPJmU0AFNg3vJUhHJjP4+pC4FNNcaeDSET2u+s376TVszt6cHVkOPqY9Yh/cdOR4K3nJX6tCVQ/AcVC5HEkJuBVRJYwPsImrvOWQuhciXiD73"
+        },
+        {
+            "deviceId": "e06f24a0-35fd-3ca2-b65a-6414cc17d8b3",
+            "hmac": "OzSE2wOddlNp8uocLj3ggQJpQUae8viTBMFl/D0Vd822qI6Vi9qNgeF4r+pT078EOYmtpLVra1iGZKk1+xYJc8wetMfos6VIGly6fHYN6t4btn+FKRFVE+UtSpyEt8s7"
+        },
+        {
+            "deviceId": "8afcbc8e-2273-3c53-9a80-5dd478f0d62e",
+            "hmac": "sjglrGydczxAA9hdPndMcL4jZPPLtOpkwJzkVP9j+UwrwnyLgguuW5cYRg3pQIWv4FA9kyvgB6gtdIQliVFqRyv7amBToYZvStH06FRDQ97TXzcuxN4G1844Odh3DnW0"
+        },
+        {
+            "deviceId": "bcea777a-7941-3509-a062-649ecb2f1b3d",
+            "hmac": "8vXGq3SLLtjDfF8qoqRsia63F3cq2RFZTu0jelTpFq5OAUo7oJr8ppbCDtqo5RgVlUQNxVWuFgQwBxj05r4kGJp35uFCzwRccvCo/8O87fKog3yJoyuqX5LBxGlDBPIn"
+        },
+        {
+            "deviceId": "856af77b-1ffe-3447-92a9-dfba326ce0a8",
+            "hmac": "MEyftYe6rKartsrzr/rvQlm/mE3t4uhki1hc6r++TvJ7pOIQNLp3eYa4bwyrMl8WYlDlYkvv3a1jp8Mdu/UlmuaDs1kzNKgcPpEIEKx5tAs3jQOi9Wv8MC0tmoKnmfO6"
+        },
+        {
+            "deviceId": "d7d976d9-a439-32e0-8d51-f46377d1c48f",
+            "hmac": "dLT6apIzGUv6ysuSR112OqZW74aWVJKgZezO1YVLrlx6dHjhmmTklRG++2ejjkqo6EJXa2DlO9vM7SjGRlQbo/dbiimW4Cakpr8otexM/k7+Eo8zhYgQV2lKdQ3wxfFe"
+        },
+        {
+            "deviceId": "2564c805-1c13-33ed-bd10-692f7dea1ceb",
+            "hmac": "ZbPrwLiYGM1Kej96ycP61GNscrlZJNTo6a2VGyLqVDZID9LH+COcyuSfdTFO2zgGHENyWIF+dxuFojsZJx3zpQW+TxLqZ+pTMdxlH1ucrDcwI0/8siRiUWXk7/Meh61l"
+        },
+        {
+            "deviceId": "4bf3ede6-0582-303a-9c94-db7757fb93fb",
+            "hmac": "PTq1snxgSyfnI3bk9q2L0Rh8/bE/xNGLYXIs3rzWaM5kIFgGoltvZf2NV9VNTYV9o8I5Fulf22AOWe6YWV/n5LLVv83l+oPQydf+O8HTEgoC79oCpvQ0rHsSYruGFM5N"
+        },
+        {
+            "deviceId": "8fc5c8c4-0ef1-3585-884c-f64ac82fafff",
+            "hmac": "LiCysWsz+JY6CYkylkpnuRvjyRcSt4tg+ZeiOoWJseXVPVVMsPK14Yug+QFzuwkOVUQvrWTVvlQ5KRBwGIwoCmLZ7bYImUurIcLmGa7GWfHb+5Kx98x9qi1NqzesoW2s"
+        },
+        {
+            "deviceId": "7a97606f-bbcb-34f1-8145-7052777fc1e7",
+            "hmac": "np0O5nUQJXB8/Y+3HAysF+UTNo9XabmzL67vdTnUFLkmBCig+5Vxe0obiwmMlCpXGzUqMduYvUluIZ4qwknvLMEICa5ny3arEZ+freCbMXCmPda4oCBn1YnEVhLrER07"
+        },
+        {
+            "deviceId": "65454636-d615-3509-8f9a-5d6d81fd7a6d",
+            "hmac": "TxFR1dDle7X0PJS0JnOV+YoJcXTM6n3HdR2Td77CsqfdXepgd4zyAUXmIuhbFbt+1lAAE7s9osJ89Q1U8mdU5gGa2Mt2XT4RDuxyxvtSlwBYjyf5ZyakMgKAt1tshZ8/"
+        },
+        {
+            "deviceId": "174d893c-acf6-3d1c-845e-57e6b3cb7030",
+            "hmac": "NYtkOCYmycTLUu/D74LtD2qxnmgeJmUO86mmCbF2aP+RzYYInonCuWcScfLpmUgDYeGv6X8MmHKzL1KhU+xPJkFTg2cw3/kbDYDXce2BWL3sYVkq99DKO5G9fx1YZucG"
+        },
+        {
+            "deviceId": "0ce3c5d7-ad92-3d68-b7c5-175523acafd9",
+            "hmac": "9nfPzf22J7btUl3PpBIYaC4kCxxbNLF9f4f0qUEdvstAAgTsXlxsGRmLZMyTAOdVFmF59qM0AjWaF32rRYKx7FE4K4kwbz52TIKR+bNeR2vBkkn6wJT87eIdM2nk5TVB"
+        },
+        {
+            "deviceId": "c9d0eba3-2281-3d16-a14c-73245da9af55",
+            "hmac": "OrzRyOyHbOzSbz8N6SNY/rIafL6RK0wKVIqDp3YrsfzcmrNBtzuSF3isEqV2uC5hPWp7mJEgcTME6ApgjgVhu5wI++gbnm/9JIPqG1IVEGn3BOlKC1oxrxVf1YHFVlBh"
+        },
+        {
+            "deviceId": "7adc56bd-85e6-3570-bcfe-035e2b6cbc4c",
+            "hmac": "Zk0KzLTL4ClLLG0Dku1q3LrY9HECQ3PkUNZBcEueV7EWPD7O4Av0AQevOwqNs7kZC/KgaRC0E/He68r3NnQffluDv9UTTzY+QF6BxUT8YrfHCVDw6Z7j9cL/GLPSGDeY"
+        },
+        {
+            "deviceId": "b6b4ec32-4589-3814-bea1-6637eb07c89d",
+            "hmac": "Gu+3j20WxVnHhYEB+zoQwaLjYW2Qw0JWhbXaJkbY4gcrsx2cjmsFQnVBeIKZ3XnL1hC00OVRiPdFZT6isE+zmppJ0+5H2PAsQz4/h/11L00h2LlR2rbFYlN8hznVaWnq"
+        },
+        {
+            "deviceId": "ab0740f4-e1cb-33cd-b504-7d14df32a1df",
+            "hmac": "NjkUK1NItlN63q9Jy+D3pIabY73c9QTeitU/x1Q/15E/5IDqB2sahBugsIsubUG4IzAH4WMDj2atWn0o11caouzd7aFH2zBKYZyp0aC1br4x5wHtsRfc9YiIgVL8si8d"
+        },
+        {
+            "deviceId": "668b3f82-c933-32e0-9181-b89475d54f79",
+            "hmac": "OKvVn5tHbaL7zd/ehncO7v8rGDkvJyDn2RgNqPf2Ga1icU7E4NFj5uRXYF2/B9tx42goS5osxIB8Uv3Bgo5vFoCS5c8uAMiwORvHHs0t2eQs3X4dZX2KItW1uDqfzCQm"
+        },
+        {
+            "deviceId": "f8559149-d28d-3378-aab8-510fb9a875a2",
+            "hmac": "ks5No0IDk+AlT7SP+EXYuIOpEKpC/DZYt73EaCDF8m0lZsBLQJS24WhjfySJviq6A7sMcwJwQ1PHavjbgCYHqIbc2L1nluW0JOMTOPonOpQ/cOxrTZU7pIDZQyAB8ZVT"
+        },
+        {
+            "deviceId": "a0c261f4-ad9d-3d7a-a80a-ff2c255e52f2",
+            "hmac": "uMHLnEv1L4hIEnZfjyf3eVfgEba+Iy7KWkifmpSTiBnrUORxmTt8w4i57dRpW4dH14mwOO3BozhihBY8gWNlag5jSISWj1EIdaXknToIMQA3+bI3dmn0BT9wp3LFuusA"
+        },
+        {
+            "deviceId": "dd0dafe0-3e21-37a3-ad72-dc38f73f281b",
+            "hmac": "6zVnx84s4hZdOz04lj/7wk5yWlg8AoIT8L0JFR4WMHYvgeEZfpfa1n8eiBC4T97ZWS95Fi2WLd200goZA3FSl9x3Mqcg/CyaOWkIcLVV9g/hOEgqttQyxSBFWUPpogEC"
+        },
+        {
+            "deviceId": "c557dd56-1f24-350f-85be-d96d62d6bdac",
+            "hmac": "jvjl4BBvXy/Kbypgj6VvEZqGWnVDZxar1mFygJqnZHoEjpGO+0/fiDyDsNj4LiRcf7FZaNI7Y746j0CHU2xKD2ZkT74x0r6/7nYDLHV3rQWL2t0PdGvcsELuEcV8zrdx"
+        },
+        {
+            "deviceId": "b487d138-0f64-33f1-818b-6a10e2ceafe9",
+            "hmac": "x8+bvLdbiqcApKrOafJYMHoiobOwbSrOJ0f2h+gBzkP/kb5sOWtdvWVYZ9zx7hSBVH6CEIUdPb+7CXIPPOU6SFJ/JFFg0RNzkEN6dQKHnTSOMg1OZDQ7yUrxN7pufZIc"
+        },
+        {
+            "deviceId": "38f1a71f-c884-360f-9a3a-bddfc1c4c207",
+            "hmac": "Gp8EY/xi1HTfJR+Qi97cc3VXZEC7+Qfb2yNSVh95pZbQv9RX1OmcsYiXAujpqM0kzw0iA8Lnrqd2mM30ESYl2cOdsGD9mXZyBdk2XUyyHytt9KVqWPN367AlFpL5bF+a"
+        },
+        {
+            "deviceId": "b392eaaa-22fa-3737-bb2a-e9d73a5f8950",
+            "hmac": "Ijv4IeI/Bq1xLjcaKC6mz6X41z61Rhf6M56czq6gzPGp13260fz8rKQbqeHYMgtx4o42rix6uYp2slJesbB3EWzD3ni2I5gV4+IP/QgQut/P/4JRiREuaFAeX9DJs+A2"
+        },
+        {
+            "deviceId": "955ead56-8057-3000-84c8-00a71da77f53",
+            "hmac": "PjKuvaw9oB9CxkQ42yHzYm3x8XFBRCCxGq7y8DfHL5FW+s4Yps/MsUVSqNSE8FNNi//Z3ffOTO0kxadtVQpne3F3iYJx4SRrAQgxC7T5Q0VP71rxG46xFqO0y+V2uTht"
+        },
+        {
+            "deviceId": "3d0b6424-3814-3c47-b5d7-b43d363ae5af",
+            "hmac": "qQXKtb0wiKyDblVIa1j22waCBwgZUlnaxxGoTItyyCVZQjrxwIwfGif6jcQ41m0pTC2G/Htd66qRlL5Ap6R9pGY5wiIbuBSCohVo331Q39hm72QfRYegXY6yo5QPvlLn"
+        },
+        {
+            "deviceId": "0cfcb180-b28d-3e0a-9c4f-ca9281832012",
+            "hmac": "LPcFgiNkUtONYfVZ8vJT/3t+5AvQfP4NXwFI3bapX9To8ixrBOqcLEJtVELivW65CjsnTJA6hCQlehXgR3Od3hOWwKEY6dhJ8q1m1iJzbnBEi9J+bJly69GzohGL51qi"
+        },
+        {
+            "deviceId": "f385a2c1-7930-3784-abe5-bdee7ed7ada5",
+            "hmac": "KzcMswkYm6qPUK5b3TXrdhbfKT7WtDZHyOeqIRVHq3oYFL+nlLShFC9A8wHuTK3K69xIZ2YGziK835e3/wIlMPvYMfdj10k7SSZNPArz+9dPbg0x+dBpR2F80xiSlq5N"
+        },
+        {
+            "deviceId": "ceae56c7-75ac-3761-9df8-79e7d67b0a60",
+            "hmac": "smRbcs7ibwBH5vti6ky+9EMab7j6yNkjHhs322QICUT2ACNkIPWcHU3hsrbiO1Cffy3ZIJYtw1sfpvqdbVDa6C+UsLFAvTLmf9fDNoTgeoM/6zJG5A/8D29ICc+Y47iq"
+        },
+        {
+            "deviceId": "c069d71a-7c7a-3372-a187-48a861a84cd5",
+            "hmac": "rbqbVgzokip2B+kAQzCLmNM23ssFUhSsu0dzslVWCpa/e2sJdGd6eKRTqQ5pt4or1RHvKQDGVZH8sUVbdwJMpYDwSQWCaI3NSycYrLwlN/4kAiVqPs7dcEXcSfwWRwTB"
+        },
+        {
+            "deviceId": "bbb9f8b7-58c8-3cd2-88b2-0adaed094de7",
+            "hmac": "Rq8PEbbHbHA8WYSezX+PIkq+rodCN3cJF3vP4Fcm019F6vmMnT0cOOx+HmcfcLCZ6sdskFgxw1/+heeMnHrgQzDWwVl1sLigOuM1LC6qHiBFuo/8d1nXwK8iKcyrzvVA"
+        },
+        {
+            "deviceId": "3e8a0c91-bcd6-3887-88f9-dba0af5eb73b",
+            "hmac": "A4JMCRsYD+30IEYt60k+gwFwTYd4EGRKcu7UzI4Jh+RD/h4wFa9TBz4tvgVjBHn45sVJtnttHBtEgGQaqGeGs9Kvt87V42d5upY+p2z3SLP0uQ9Fc9kkgzH175tgG/V6"
+        },
+        {
+            "deviceId": "bedec102-c954-32ea-88d4-1d6b65ec50fb",
+            "hmac": "YgXHKjkol00np/eJOpLvRCyDM0aQ3ryxnPEX5dWQ0nhrdfJ4yQ0b6rbwdqpb52WGkr18eBEDrZ4K7flVrU/ZADzOk+40wO3PjA31PSq0mrgpPrruhtJwlbNlRyW8eLA9"
+        },
+        {
+            "deviceId": "e15cdd10-522d-3518-ac0c-9aad645e40e4",
+            "hmac": "ADRYq9BRWj6BA/nXtytYEoTTvw9WILkWTIUA0EeAZcwcnoRIqhXQ9jk+8MZJwzZMv3QuzOEFti2He9vRPYHYDR+40T5FIUEvpkxlv61JGXCUhbjQoBTgBYC1L832HeHN"
+        },
+        {
+            "deviceId": "f42c7321-099c-3096-a9e0-2cf6810465b0",
+            "hmac": "oZWHxGKZW584Zqt5zjsBgcQRvU8cxd1q/CTrJoinW9G7exeFf18UwbwG15goQZJ2TyYzd2E6WtlPF/MOvH7kAPG/eaugwackKtsH+wuGsiwVrxCdCRiphezcBMsGNn3I"
+        },
+        {
+            "deviceId": "2cc8b02e-6dd8-38da-a1ba-87fee921ebe2",
+            "hmac": "qXT9tvggyaeWD0+bUuDTIY6R/dH6GCIDJT0IaptzI/YexfuEP0hNiSmQYogxrS84xpvTo4hM+m5uacHNxvoRfjeRw93RrCu6LlIBKgWGIV0RGyfd8oE2p+yAHPMSmLA9"
+        },
+        {
+            "deviceId": "44969b67-c592-3467-818d-b368c871c385",
+            "hmac": "I4aMre+3KV4sc0z74ra1ObCiwmS0iDgzj3YW9f8KGHcvN7FWX4J/t9AnsasPEJCKJgRXnClahn1uP5yhWIGHWsBq6dxM3MixtrbgOQwQdb6nsrmGwvOge2/0hSac3TRc"
+        },
+        {
+            "deviceId": "8568e57f-54e2-341d-ae23-84af1ccdf0c8",
+            "hmac": "G+7/vrnGulTf0Ovc+8zqUhF2r16jMnkIBMCT5jknPPxn3lU2rt7qma2RFtsUdpKcIpAMm93ojEkRAHqKWKTa5S3K2yaXztwweivHtdk/aiBA2rdRIND+h20Z7apDuIfy"
+        },
+        {
+            "deviceId": "052fa9f2-2344-32a3-bd56-dd17f54bb186",
+            "hmac": "mBrz2R3ag3AxNv02fCMJnwBja5UIwEGDdFN/qxpHvMbfcINDm8+quBmAMLJZB7kxj2b2nwX/rEQKE8vrY8+P20rCxB/H3i711LtH9iolgTmZKcHg0nyCc0L87WXQFPiD"
+        },
+        {
+            "deviceId": "9d0e70b1-756f-3055-9036-50ba81db7ddf",
+            "hmac": "1fTxdwpAA1AUC1MUDHLH/I+HjjFqyd7NZt9titRsQr6UmtDj6+0AB9BBQ8mXNF5rS5ENe3eX+5Mo04uGQ3TeZisoBKO7k0bCXOxY8+2XqZ33/xFqSVxtMamsaK5yyVmN"
+        },
+        {
+            "deviceId": "eaf5adb9-fcdf-31d4-b468-c7cb37e8a2b4",
+            "hmac": "y74+Odz4+6FU5mRO6ykWqvdSzOrrwHh3YMMOSq4bjWf+SW7MBGZ+KxFqktGfP1V1vEWn8BuhLsG/sh/1UIlXNNUV0jVoY4myKsYubWlm5J3TvKnP4XXl2FTZykAl22Sd"
+        },
+        {
+            "deviceId": "16837de9-f098-3a35-a45e-e80f2cb626ea",
+            "hmac": "+i/4LQ8NqJVErPBa8mISjr6MmNzGDmhJIdLqrS3+wxzHYZ4jjo0avGGPs4OuvRhS9YZqRv8TVfgYvQAHDQLIy/NTkASWtv7l5EQdKW/zGfRqweJm5wu5iTvPIefJ03LB"
+        },
+        {
+            "deviceId": "e63f6a15-b01f-3637-9bde-bc9a1617f427",
+            "hmac": "yE5N5eMYxJsFVQb25tMs5VKt5XIQ6Z00moEDCzl+AlDXl1NoxXIC/5HdFEdCvuuSSCif8FDFGrMmmzeGv/Lv8m5swq8iUmY6j7VUz/I849aWHl06nWyjyTMue6baInll"
+        },
+        {
+            "deviceId": "38785640-6e06-33f0-b9b4-d96ddf24901d",
+            "hmac": "MZjfitFD3VGmL32teMTLezN+bT2gpLvVH4LnAg9DIVWurLeC6huX3rbf8fW0TVMuIXNt/h/zW8OP65OIuUf4RJNHdJxFlxcddd2zU4gFUxXK+VpkrQaR9b80amdC+Bdb"
+        },
+        {
+            "deviceId": "b0e74ed6-89f1-3a41-a78c-9d334a0b5209",
+            "hmac": "Ie62LpagxLy6YIa7XKpkoU1QJC5k2vqDdE5HefY2tGyBnJItQGl+gzE7gjKuw2zLZIRYQk2birP4BI0Lz8YHbQnla3Oz+OiueNgGJrweCSGSUb3S9EJF4hIRVecBjEp9"
+        },
+        {
+            "deviceId": "93f84459-9561-32a1-aa94-2781f36b90c9",
+            "hmac": "LyCZIfTHJaDLLWlzWxK2br8wf+0Q3MQ/8FmTGL4/HlSp+Ql3Nq5Yig9Hi6JWQOV86aAnhOAye2ahhdC5QvErlY4hut2AoI/BpWHNprnMv+FxQFxSUYeDteSN3d3yMMwv"
+        },
+        {
+            "deviceId": "02061dde-0eb0-3284-b0da-ed580ccdc59e",
+            "hmac": "2SFdPyiNJpwHsiaS/UB7WAPqbEt2nKyC/CLfq7YnkiNd5nTOD/RVaBEJCiEdSwNTeZZvR6CJrJ/SchxOubLdnXBnWfLviL7xFiaNb1zALBV2m5xxzdSj9YK6Qyt2Mjb6"
+        },
+        {
+            "deviceId": "28e6244b-ae24-331d-8d5b-42b9f10e398e",
+            "hmac": "IKV6biVGQtgMsHZ1D/GJVZx4sNVtf6CDlUVzzMg0nQsjCqd2GkHI0bz7AiNfdWjB19Yr0TAWjenGQFOvuGIZCcwWRXNtSXA/bjy5j8GkkHwNxrDsoa5PAasU90KKOQzF"
+        },
+        {
+            "deviceId": "cce9beb7-8eb1-3629-b70c-33512e2fe55a",
+            "hmac": "0+lFCGbcWa+VRuk4jUSSAP7Kxigj457HuLz6PWLkgde4lf83Gh1Ieusw2cOYU1gnvwV2o4u1TGUXQXmmciNaC1giqHd+ElWK4/ljo5flxLKuDh4Tw3Ppxj6aT25XBA91"
+        },
+        {
+            "deviceId": "1c5d09c6-085a-3b2f-9d9d-632ae71ebe9f",
+            "hmac": "zb3bxIFaSOpD0T+5p2wclAgvxlgD2xgwIdPRmgAPYgwQZkMc0OgOjnHaZbiqC57ugS7akHdNZKS/X9oxX8vIOTrYBU95azOkIxwSETP1Pl352Vmdk6pderHMJtHDE2YR"
+        },
+        {
+            "deviceId": "cfb6901a-3b20-388e-9147-a439eb54d42c",
+            "hmac": "ZKdBrMf8ytzI9yp/e/vMMUlT22AaU7KP8Eex/NOMLKve7AA3DWK1HiU+3MnJa/9aKY26cLzoqyCutPc2oqRjesIO7rqk0eYunptLhp0jOe987+MGNLrMuxN5OhMv1Z2X"
+        },
+        {
+            "deviceId": "359ac06d-a049-3153-a592-c62267901de4",
+            "hmac": "k52I+AsFa/aV3x2ZhGsukWAr6002Nolr2TkqruJUpdml1N0psRiSjuDxA29EwyMoE1NF6m3/LzEVvQBidT7NYcURcpuMLfiE3183BCyoh0Wzzzi72K1ab9SqyK5l+x1N"
+        },
+        {
+            "deviceId": "ea46a4a9-db37-32c0-9e9d-a589b0d03255",
+            "hmac": "X8G6IOAdvjomFZhUNVKFYuw/8m9pCNfkuMxSGCMMGd+vOfpHCPzr1OAE3bLrOX3gisb8kTw8XINWv4dRyKovpWioeu7WBG6ZCQgEaY9HWw3bXQx/kt573bas1PEL5Wpl"
+        }
+    ]
+}

@@ -1,0 +1,33 @@
+{
+    "headers": {
+        "Accept": "application/json, text/plain, */*",
+        "Accept-Language": "zh-cn",
+        "Host": "edith.xiaohongshu.com",
+        "Xy-Direction": "90",
+        "X-B3-TraceId": "c8981c57e4d864df",
+        "X-Xray-Traceid": "",
+        "X-Legacy-Did": "ea46a4a9-db37-32c0-9e9d-a589b0d03255",
+        "X-Legacy-Fid": "",
+        "X-Legacy-Sid": "session.1795684138898693396187",
+        "X-Mini-Gid": "7f4e9117962e577bd55b9d626009d8900f5829a947359e93774ccd5f",
+        "X-Mini-Sig": "13f645df66bb36bfcd3a8a9231e61126b5849eff6545679cef9629e1527e4262",
+        "X-Mini-Mua": "eyJhIjoiRUNGQUFGMDEiLCJjIjo4NCwiayI6IjMzMmE2MGJkZDJmYWM5YjllZGRhYzQ0Y2IzYzIzZmQyNTVmYTg3NzE1NmE1ZWQxYjAwMjAwODgzOGM3Y2MzNTQiLCJwIjoiYSIsInMiOiJiZDRmMGFjMzViMGNkMjg5NWIzYmY3YmJiM2E4YjU4MDExOTRkNmIyMDRjM2E3ZTNiZmI5ZmU3YTRiNTViNTg1YTVmMzhiNzU1ZjMwYmNiZGNjNjEzODdiNGFhMDExNzkxMTA2MGViNWMyMzNmNDkzOTRmNjk5YWRkMjQ0MzczYyIsInQiOnsiYyI6MjksImQiOjUsImYiOjAsInMiOjQwOTgsInQiOjYyNTgxMzYzMCwidHQiOlsxXX0sInUiOiIwMDAwMDAwMDczMzg2OGQ1NmFmZjdkZDIzM2JlMDkyZDk3YTJiNzAxIiwidiI6IjIuOS4yNyJ9.hafWndlgsgB6oGMrPrjAVfL52lftfAMxpxNHBKWh3lksF3W7_ebc3aDKz6_vWxmbCvdqQsaAb6Zx9WznrFjlVElQKCQzoeZYgcgvjrUiWsItnQLCC7K-KVmUJtF2eKq3ipJxpxq7Kwx3M31ihdwPbOMeFlidmIEaCCLTDDFTg7CN15eS2V9PYUs91ADMYtSDeV_oEFIlBbwUJqZNSGBbgQe82eogmehPBPKO0EYf7E4uu4GEBkALcD9mx6X91gQzNzD5r_ADykeuI47ZLH-H7KA5IN_ohVqL1uv6NCTzuYhFmKL-LIGmLN8DMXrke-Vh8r1DR1GkTk2c8jD-BhIKcwKY29q970XIs9k-wIzGhwJAaVPiiuiD_9LnAPhE_I6VNJLxwp9VH5wNmIFJrPyxFhtd93NaOm-fMYSrXk2VGuxY3XcwtSFXowjuTbSpadXqdEZs8QfKwCZEqZnk1Ld4KxHAmFhbIjrTL_FJU3_4mAzqmNFrjRoc5X5eYmvSXx8gu_9tn3GcnYfwHIoHn_TdZFRkYifa2ySlLdqwHekIjmum4rHpgXqIkHuqLf9F7sV2xu_C0McjGJC73TfXts2fL7ou1A7dTn-_HDOuVon8Qon3NRIs-YopKmbPnWrBzELV8q2Io6qnbPT-TSizoHYzE7JGeMxuD97UDwk3tZ4chnmc21UfKD7rEBptMK8e8ZeTJwcba_AkATqsV7FSbZh1rnKFHXSKp3pgFWUtl_2GZPv_W-hPJjs0rXNkGOQrRk-Kz_DcrW-uLTXL5UNyxtMiXrhudWycXLg2fpLNXAimKkZB2UKWzUfJeLc2IpLgerj3mdSvAcrNpQ4Vtbb2dg71rgilaSX5Aahzn80Ap-84fVsaE1r7o_7sE4zO4hsq9J_GOPIiqaw31U__SBXZdbS3100HJ0lbBwHSl5rjVeoGHfF9ePG2Q58emWz_esBC4C72OHr2IUgaCX_1xXksHOVEQS4toU_0gJWM0Y5ejYC5jLFuslaGw1fU72WKjQQCnq1bRMP5xyaX31nXnKkjXIuXYSJqnDxiiO8LDlQqMwumwiqd8t2tZhDE6dWiwfO7hgThYR6p-i9gwCBc6Sk57r8hF7d3n_4fSKm4LBuaXDSzSYW-hNkXsZuuZbtsW28Zvs-WZTy54hR-WRpXpzKfD1c-lTj1V0fHNUVcle7fWi6blF6ab0F9XcB6lvJCAtNGW6d4uraW1UrFZsJzfFobfBMWupEffNXYxMuWsxEaJvkfEsPd9IpBueREEX1Bzgw8fO4BSram4OkIrDvm67_Dvtcp0BQlcsZuZmPPcs-LgIPdumI.",
+        "X-Mini-S1": "AFQAAAABzwt+aFjR18XGddk5QMJhrSszjhsz1vlz0VErb/DtEedHe+Y+pMryXPTrKLidvgwsFcH2D2uP5qc=",
+        "Xy-Common-Params": "fid=&gid=7f4e9117962e577bd55b9d626009d8900f5829a947359e93774ccd5f&device_model=phone&tz=Asia%2FShanghai&channel=Guanfang&versionName=8.95.0&deviceId=ea46a4a9-db37-32c0-9e9d-a589b0d03255&platform=android&sid=session.1795684138898693396187&identifier_flag=4&project_id=ECFAAF&x_trace_page_current=login_full_screen_sms_page&lang=zh-Hans&app_id=ECFAAF01&uis=light&teenager=0&active_ctry=&cpu_name=Qualcomm+Technologies%2C+Inc+SDM778G&dlang=zh&data_ctry=CN&SUE=0&launch_id=1795684139&origin_channel=Guanfang&overseas_channel=0&mlanguage=zh_cn&folder_type=none&auto_trans=0&t=1795684139&build=8950809&holder_ctry=CN&did=0e44bd3b2341b596719b83ee9df3891d",
+        "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 11; PFGM005676 18 Pro Build/RKQ1.213716.008) Resolution/720*1280 Version/8.95.0 Build/8950809 Device/(PFGM00;PFGM005676 18 Pro) discover/8.95.0 NetType/WiFi",
+        "Referer": "https//app.xhs.cn/",
+        "Shield": "",
+        "Xy-Platform-Info": "platform=android&build=8950809&deviceId=ea46a4a9-db37-32c0-9e9d-a589b0d03255"
+    },
+    "body": {
+        "brand": "PFGM005676",
+        "deviceId": "ea46a4a9-db37-32c0-9e9d-a589b0d03255",
+        "g": "7f4e9117962e577bd55b9d626009d8900f5829a947359e93774ccd5f",
+        "sid": "session.1795684138898693396187",
+        "did": "0e44bd3b2341b596719b83ee9df3891d",
+        "userid": "692984a1000000003702e6db"
+    },
+    "main_hmac": "X8G6IOAdvjomFZhUNVKFYuw/8m9pCNfkuMxSGCMMGd+vOfpHCPzr1OAE3bLrOX3gisb8kTw8XINWv4dRyKovpWioeu7WBG6ZCQgEaY9HWw3bXQx/kt573bas1PEL5Wpl",
+    "create_time": "2026-11-26 17:08:59",
+    "update_time": "2026-11-26 17:08:59"
+}

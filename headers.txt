@@ -1,0 +1,18 @@
+{
+    "Connection": "Keep-Alive",
+    "Accept": "*/*",
+    "Accept-Language": "zh-cn",
+    "Host": "edith.xiaohongshu.com",
+    "Referer": "https//app.xhs.cn/",
+    "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 11; PFGM001668 18 Pro Build/RKQ1.213716.008) Resolution/720*1280 Version/8.95.0 Build/8950809 Device/(PFGM00;PFGM001668 18 Pro) discover/8.95.0 NetType/WiFi",
+    "Shield": "XYAAAAAQAAAAEAAABTAAAAUzUWEe3d4f0aD9/c+aCLOlKGmTtFa+lG434HeeFeRKRAzdG2nLJjHp2pquJbz8Mp3Zl+2fY3QgxKEzeBMrr0iShpjrGV0XzforuR6ZR7O0hWI/e7",
+    "X-Legacy-Did": "28e6244b-ae24-331d-8d5b-42b9f10e398e",
+    "Xy-Direction": "90",
+    "Xy-Platform-Info": "platform=android&build=8950809&deviceId=28e6244b-ae24-331d-8d5b-42b9f10e398e",
+    "X-Xray-Traceid": "d056c5ce59bff309e0a488e67a14dcb7",
+    "X-B3-TraceId": "e76481138ca3a8c9",
+    "X-Mini-S1": "AAEAAAABG6uF3F4iBB1yGEtIgaR34m/vfP8nn92IHEFrDDCB4PSDdt8+RrflWE7rq39q/PefFa40B1HMOYU=",
+    "X-Legacy-Fid": "",
+    "X-Mini-Sig": "6b8f5cb63f64585516a85955204c35cc02017afda653fbe54cb87b9aec1f5546",
+    "X-Mini-Mua": "eyJhIjoiRUNGQUFGMDEiLCJjIjoxLCJrIjoiODdjZmIyYmY0OTMzZmQ2ZTE2ZTBmMTBjODdlYWIyMGM3ZjgwMWY2ZTNlMmUyMjhjOTUwMjAxZWU0MjBhZmMxNiIsInAiOiJhIiwicyI6ImNjNGVjM2QyZmY0ZjU4M2JlMjg0YmMyYzA2MzU0YTQ5IiwidCI6eyJjIjowLCJkIjowLCJmIjowLCJzIjo0MDk4LCJ0IjowLCJ0dCI6W119LCJ1IjoiMDAwMDAwMDA3NmIyN2Q4M2VlZTM1MWM3Y2UyNjJkM2IxNTJiZjVmYyIsInYiOiIyLjkuMTEifQ.KRp-feH_UsnEmh88SEYA8Q8TZbKkSCXefg8q0nWVHhfcO8cTTcm2hxCOuLUTiZ_rKQf9CmZpTgfceI5_-xQ-IGv7C4NaltF3Ra9G7oYQ6JuzhE3o9O0q34ovhrw41R7ZQrorkaiiSoMGJY0jznZSjaNz9SrDPiUEWIt6LAUdEfcHfzmDZic_S-IDoTL2eLO6EC2cOm7DbWLIrRKcuddGYFMp3x0NWrriUXyn7xGxBA5F-t15yFpwruubLHD67ZwjBRYUK5rUde6OY4ehYKdxLnRBZ7VHuR3RW9htXh4Ng8hl8_EYIZ7vnk6IopzY4jag-cWfK3hLU-z4b5I1z4srZd8gadMGeFJ9mklhNNrSOp_OQNSD4PzXRZSOFCIr_1ubecABeYAWCX7K8KGX_DcpZflfXIIPLtZwuPtvLwEoTR8R7GDpVEf-7r18DmEi94DI41NgmE7LIu634o2I8w3xKmIZcwm6lkx6qN6Weamgd5AE76lmu_38Hbfap901LvPWs-_ah9jpjhOBEoMjTLgzdW_GeqVeYxPJWNPGP7Qgg7xeUoojzS4rcn3ac-iKy7eVtracixZPo46n1cPa5JCkGMjEbOIJpdDRdtAT0WveuaubQYgI5UcwodUdNDZZUgiX5lzA3kr6UFCnhe4j4moCXunKhCOsUgNvzy06hnubLFfebWf1P4HQaWRo-bnrMz0pmO8BqTRz2zUNy-5Hgp-Z1ahSTShTGPvWhP6-An0dFPU."
+}https://edith.xiaohongshu.com/api/sns/v1/system_service/vfc_code?phone=6949324845&zone=1&type=login

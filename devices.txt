@@ -1,0 +1,30 @@
+{
+    "enabled": true,
+    "tag": "check",
+    "count": 1,
+    "index": 0,
+    "accounts": [
+        {
+            "index": 0,
+            "headers": {
+                "Host": "edith.xiaohongshu.com",
+                "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 13; SM-S918U1 Build/UP1A.231005.007) Resolution/720*1280 Version/9.16.0 Build/9160805 Device/(samsung;SM-S918U1) discover/9.16.0 NetType/WiFi",
+                "X-B3-TraceId": "7e7e8dc7391b0b0f",
+                "accept-encoding": "gzip",
+                "shield": "XYAAQABAAAAAEAAABTAAAAUzUWEe0xG1IbD9/c+qCLOlKGmTtFa+lG438PeuFeRKgTw4fhlr41S534+OYNz8N8ic5+g/MxQgxIRDaKN72miSJl0OHggm7rnae1ogRjAELq0zYu",
+                "x-legacy-did": "a63a88b7-076b-3fe3-ba3b-6ec2c6be95f5",
+                "x-legacy-fid": "17741423381099e53baa0f23ec47d61f70a55baed301",
+                "x-legacy-sid": "session.1774142340260890479964",
+                "x-mini-mua": "eyJhIjoiRUNGQUFGMDEiLCJjIjoxOCwiayI6IjI5ODdkNzIwZDcyYTE4MjI3MzQ5NTA5MDE2NzkwNzJjOTA5YzgyZGY0MDU1ODgzZGQzMWRiYzhjYjg3ZGJmNDkiLCJwIjoiYSIsInMiOiIxNjE3YzIwYTMzNmZlNDJlMTU2N2U3ZWUxODAxM2QxMzQxN2E5ZDI2ZTY5Y2ZhMzU4MDUwODNlZGY1YmZmMmU4N2E2MDhmYmJmYWE0MWUxNzkxNGQ2MWJiNTdkYjk5NDIxNjA3OTI1NzEwYWE5NzU5YzIzYWUyMDQ0OGVmMDgzZCIsInQiOnsiYyI6MCwiZCI6MCwiZiI6MCwicyI6NDA5OCwidCI6MCwidHQiOltdfSwidiI6IjIuOS41MyJ9.NDLXeZG4EEzCtQ1nwtPyUqSp3ZnigZwvCUkVbSVYKhbtbPmbhMlrVC0b7urXqQAbCWSbvQqcXBwPvSG0CZ0Z_Un9jBkvd9T0Gzqck_-Ij55k8p7o0BiRwkuYpPJV_XxHwAX_DNCiUbb497gWG7nx5U2pZmJHzEHVebxQnaWtQhrjK33XW8Y-2MZXYri7PLFBA0qs2bZhALAdMuTPZOcf4a6pEpTt7MALajmFsVjMSkQHC2xQneZHXMA6nawtSwgymJzxBUKE7LvPsrq2_dSnkDMNuepkwrDjvTkYvPVrGMoE-MkwcP1PMgqNJ4O6qCudU8gq1IlQW1G3BVCVWjIiIIhYboU7X2kyuCuo-IWxQIs1pMuiLML076Zb8hnUU72uDaLJvxgV_wIkbQ_ix4PEXGmCt4Ux3kG4poSDGNvxH7q5--pv7i4-H3HrmkY9Zu8pWIyOiPORYOKtyBQaUmzwj4fZ0peXcqoLI2b7gsQIau52jULKYZ3QDy1c8iBg0B1sQSafv_eK9p17F2yX5zIU1lvO81Pj32pIbk2RPoQ3MW8-Ci-MQIwIJ0m9H1CYtWI6KE3kube1nHyhGnmUZgAj0GrEi-xRUwkzp5mFQ1Kvb68xBjuT_llykEGX1s0EvAHAp8hNs9q16E_malTEwBi8yrs6yPU0pZv-OUUoVL68SePFgNtK3MPlS_AXv6fVC4vz795p3j-NtU2YMPH8EPuFZyrSjx9X6OzOkUtK0b5pz_z5lUSEyrm6-AnBJ9biRQF7mPkneCaXM7qx-CP2-3wJA2EVsZpouPb4h246pTHVZlq-tvKxXomxCEv43ldX_nsyLpBmyh_X1cKPwiywvNomq8cGNV6_e2bTCAZThjC33KI7Ch6mtFJ8vmWPlURVystxPCsAEzP3wjmwwXgdEYrP1Qcv2ksUS5urGc8-PMMUzuZIgpKccScuz3UtSnTMaB2CJ5U0KDimuT-x6cUK8mVZ3aE6ddjDFEhVSNPY_htIrC4Z5V76hgNtFfg9kvFYDRpUlCbAMmuS8vaR4fItQF8srikM79fR54552U-cm7XIQ6pAod-t7nR4_RsXz9HTL6GJZ-UtjipoBiS3giPnd7EICQi_uHKg_Qagi6MAFejB1jd-WXgxfGcmtXo6rb_9HTmwquXJoaY3U8b7RhMD46i7TA75eiVJxUGKUZBtLZrg8vE.",
+                "x-mini-s1": "ABIAAAABPoY2t2LP1IvlvhdSwIhzjF7zRBtj+rgCTp9RN7DTmLrfNFG5KEYpAp4xPmjSq9yHggplR4w7hn8=",
+                "x-mini-sig": "03d56f5fb8f580e52082c2c40b5d63b3fcd228dc0150b82b8c3a518ae76336d3",
+                "x-xray-traceid": "ce898fe243b3a43b7c9605ea864a201a",
+                "xy-common-params": "fid=17741423381099e53baa0f23ec47d61f70a55baed301&gid=&device_model=phone&tz=GMT&channel=YingYongBao&versionName=9.16.0&deviceId=a63a88b7-076b-3fe3-ba3b-6ec2c6be95f5&platform=android&sid=session.1774142340260890479964&identifier_flag=0&cpu_abi=&nqe_score=&project_id=ECFAAF&x_trace_page_current=app_loading_page&lang=zh-Hans&app_id=ECFAAF01&uis=light&teenager=0&active_ctry=&cpu_name=&dlang=zh&data_ctry=CN&SUE=1&launch_id=1774142337&id_token=&device_level=&origin_channel=YingYongBao&overseas_channel=0&mlanguage=zh_cn&folder_type=none&auto_trans=0&t=1774142342&build=9160805&holder_ctry=CN&did=93448b5b6b21af3d580d1b3caad5dd6d",
+                "xy-platform-info": "platform=android&build=9160805&deviceId=a63a88b7-076b-3fe3-ba3b-6ec2c6be95f5",
+                "xy-scene": "fs=1&point=0"
+            },
+            "create_time": "2026-3-11 19:45:53:666",
+            "update_time": "2026-3-22 9:18:49:674"
+        }
+    ]
+}

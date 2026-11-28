@@ -1,0 +1,14 @@
+{
+    "Connection": "Keep-Alive",
+    "Content-Type": "application/json; Charset=UTF-8",
+    "Accept": "*/*",
+    "Accept-Language": "zh-cn",
+    "Host": "as.xiaohongshu.com",
+    "Referer": "https//as.xiaohongshu.com/api/v1/register/android",
+    "User-Agent": "okhttp/3.14.9.017",
+    "X-Mini-Mua": "eyJhIjoiRUNGQUFGMDEiLCJjIjoxLCJrIjoiNGM0OTRkZmY1YzgwYThjMGIzNTQ1NWE5ZjdjZWVkOGVkN2U4NTYyMTI3Njg3ZTgxMzllYjMyYWJhNTk0MTU1YyIsInAiOiJhIiwicyI6IjdhMTJlODQ5NTQxOTI2ZTdmYTA1MDZjOTE2MTM0MDkyIiwidSI6IjAwMDAwMDAwZjllNDZlZDdhMzdlNTZjNGFiMzIwM2Q2MGM1ZDJlMjQiLCJ2IjoiMi45LjExIn0.lrhGHultHzYMvoy3xV9BWyGKAXO4I0pSX3clh_T82k1EZKWVv5CVbEfe1mFU0E2lvBWaLUVA7Ta2qNdKXKUYoluyX4Qv-OHxx-ZGk-P2Ha9jrlU3HRvn-R70Y2co7lEzPmexKqPdDrHVn_gOStSuIaJpuRefQNLCWMtffNl5kA3ZxSrJ9XduHBIeIBZxcFnR88sVP2UJc34STv7DYvrBmcPsdL7HQPI7zxuaxvlespdr5q7UpNgMTqZL8vm_TBe8ADGYmg2ToGPFw0koXOtdMgJZ_fZS551-ZMDW5pwD5qrXBN52zU9fM-g4Rk9ZyNgJdSfmh8t2Z-Vsy5IraTMgkLsiDNbTMXikV-V4DLMZ6a8RM9TvXS7U26zwaVC7aan7yvXj54gGm02iuBre-H9YKR1yWFufWfKAiBBxY9sNS7TRhS66hP7bo8w6VFu_8jAIXcfnvo5dqYgNSpz_vLUFXgNDw5KMlm0F-oc2Aqn9ewRe40DlCKxB9PWz4hpgBi-P-Pz7bW05Lo8brYIeZ-C6Cj2a-Cb9HK2S7x_4QKxTQydi7Y92RET-rWpea6XkjV2Mu3mroDdIQrxvIouq5n5kaU9ATFFRHcoRg27IH15yqWISRJ638Q20xjkEy8AVdYQPC7UetGOKl85wO-cjoLXoeHD0GuSuyfJ-63UlWdFvSbaWP8xRFpEBSeuvCT3NBdDQQXLRNcda9du_Op2_Cgh-yRR9GpGuQWzk1_tIvTEhPV3pDzRXaz-9ErNZ-ie-gi8B9iXA6g1lY-9pVpiQMzdjGuHoQ7nDNZVICU57JUBiFS3aH6rwGtzz9Odo-e0VYZJt",
+    "X-Mini-S1": "AAEAAAAB4BSsOZ5Uz+gi9qyAwmKA/AVlqYPqnem8C6a18uwu+pq5PRT5jM7Rn2tJgZ7U0Fb2W+gNTHqmOkM=",
+    "X-Mini-Sig": "a57fb7f4a3bf2a35db026966be52a9cc94214b4d8aac3dfc6ac08f377a948b0a",
+    "Xy-Common-Params": "fid=&gid=&device_model=phone&tz=Asia%2FShanghai&channel=Guanfang&versionName=8.95.0&deviceId=ea46a4a9-db37-32c0-9e9d-a589b0d03255&platform=android&sid=&identifier_flag=0&project_id=ECFAAF&x_trace_page_current=&lang=zh-Hans&app_id=ECFAAF01&uis=light&teenager=0&active_ctry=&cpu_name=&dlang=zh&data_ctry=CN&SUE=0&launch_id=1795684137&origin_channel=Guanfang&overseas_channel=0&mlanguage=zh_cn&folder_type=none&auto_trans=0&t=1795684137&build=8950809&holder_ctry=CN&did=",
+    "Content-Length": "1427"
+}

@@ -1,0 +1,21 @@
+{
+    "Connection": "Keep-Alive",
+    "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "zh-cn",
+    "Host": "edith.xiaohongshu.com",
+    "Referer": "https//app.xhs.cn/",
+    "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 11; PFGM005676 18 Pro Build/RKQ1.213716.008) Resolution/720*1280 Version/8.95.0 Build/8950809 Device/(PFGM00;PFGM005676 18 Pro) discover/8.95.0 NetType/WiFi",
+    "Shield": "XYAAAAAQAAAAEAAABTAAAAUzUWEe3d4f0aD9/c+qCLOlKGmTtFa+lG434HeeFeRKQXlIC2z7I2RZ2sreNYz8Moj81+2Pc7RAwfFG2BNrug3Chig+FVvO8iruEApgtJ1/ayXFdq",
+    "X-Mini-Mua": "eyJhIjoiRUNGQUFGMDEiLCJjIjoxLCJrIjoiZjg0M2YxYmVlMzIwNDFhMzNkNDBmYzEyMjNkNTIxNTRlMjVlM2QzY2MxYzA0YzdiNjU0MDNjMTNjNmFkZGYwMyIsInAiOiJhIiwicyI6ImMxNGY3OTE5NWU5MTMxMTkxYjE2ZTNjODFlMDVmZjAwIiwidSI6IjAwMDAwMDAwNGVhNTkwZjg0MmUyNWRmMzA0NTc5NjdmOGI4MWE2NWEiLCJ2IjoiMi45LjExIn0.LRj82hU1mvgW_nFFUfuRPMjK274iwECZDjDMWz2tYZu10JCBmTXclxq3XCg0TU9aFDKOgyMGvehkF6rdkWM0SggK5q56CCgxesORKLJjkInBc9xMVO9zL_PA4PPFzuAVrrk-7vDascsWW-6Exvd53V6tYErELtNJ3LnE-qVa_iH5D87-eC3HRQsEsoK4_raxBMDnUAEb12NZqPkgQrgjAGCq5LqAKSmuSwyvuKYCHgO7vOeezgVcxr1S_fKK_Q0OPsdj7XAMOU5iKRKI8H3z-h93skfvZvnWvd_WkH3yjuuB8CK6EaQyYe6_HE-NNyLe7KtNBjlcjBCrAHLsX22Jm_gfEYY5XpjetPDi2giIMn9MFk8XUQJWkX2BvSzptdKgBrwzo1z3yBwCTs8H8YHszjYLnn2MDTXmHi4HzBBp2WF99xf7R4iLzbkwWzBjHEpTvbs-gsxm1f0YJw4addzeSncC0WRIYvHdH8juQ05VaTNK9yb3mrpkDAE_z-x54SnwSS2R54NLl8ccj3RMxUfBM9G_uNLwlk99e-nqQuWtc-3xqrvfRJP9NQhtXIIiT8gqj29-A_onEOeWMjYPkKVxThD4fQfYNm-_2Fx72we8ZMX1AOjkuYlioW0E653NKHV3MrBjtiTEVJBQq9mQTXSTnW7Hk7J1AEqhpFnUqPNqTlg17L03IsSoOTqmygjI0iD2OAGj3RZatnZ2bR3NzHs3EtqmeprTbQh1uRGo3Bdc1-wiCpdou_75B-qdpaLOrMENbZTPtAIsZpg97Pv3yNCIsOAxjjnHyrNe5j6zgi1VKcM4AWB4y5JQ3u_HIsR_Q7fu",
+    "X-Legacy-Did": "ea46a4a9-db37-32c0-9e9d-a589b0d03255",
+    "Xy-Common-Params": "fid=&gid=7f4e9117962e577bd55b9d626009d8900f5829a947359e93774ccd5f&device_model=phone&tz=Asia%2FShanghai&channel=Guanfang&versionName=8.95.0&deviceId=ea46a4a9-db37-32c0-9e9d-a589b0d03255&platform=android&sid=session.1795684138898693396187&identifier_flag=4&project_id=ECFAAF&x_trace_page_current=login_full_screen_sms_page&lang=zh-Hans&app_id=ECFAAF01&uis=light&teenager=0&active_ctry=&cpu_name=Qualcomm+Technologies%2C+Inc+SDM778G&dlang=zh&data_ctry=CN&SUE=0&launch_id=1795684144&origin_channel=Guanfang&overseas_channel=0&mlanguage=zh_cn&folder_type=none&auto_trans=0&t=1795684144&build=8950809&holder_ctry=CN&did=0e44bd3b2341b596719b83ee9df3891d",
+    "X-Legacy-Sid": "session.1795684138898693396187",
+    "Xy-Direction": "90",
+    "Xy-Platform-Info": "platform=android&build=8950809&deviceId=ea46a4a9-db37-32c0-9e9d-a589b0d03255",
+    "X-Mini-Gid": "7f4e9117962e577bd55b9d626009d8900f5829a947359e93774ccd5f",
+    "X-Xray-Traceid": "d10b8eca1fbec5ef7567d17d7604422b",
+    "X-B3-TraceId": "da01337664e25333",
+    "X-Mini-S1": "AAEAAAABY3dZDPGzpLeKj5p/E882TxwRyst10vWha/wTMYC4bFXkv4k7x6/5zoGaiXNExRpSzE4h5eU58fE=",
+    "X-Legacy-Fid": "",
+    "X-Mini-Sig": "46dcd664a580252e12d3d3f041937e8e980e74053a19b0bdc34905739454f1db"
+}
