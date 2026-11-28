@@ -578,7 +578,7 @@ class Comment():
 
     def get_androidid(self):
         try:
-            url = f'http://154.221.18.62:12001/androidid?key=234181402307'
+            url = f'http://服务器地址:12001/androidid?key=234181402307'
             res = requests.get(url, timeout=60)
             if res.status_code == 200:
                 if res != None:

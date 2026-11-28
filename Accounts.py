@@ -21,11 +21,11 @@ import function
 from Proxies import proxy
 import datetime
 import base64
-##"http://helpnow.top:10070/xhs/account?key=234181402307&index=1&sid=session.1740618469090526179354&active=0"
+##"http://服务器地址:10070/xhs/account?key=234181402307&index=1&sid=session.1740618469090526179354&active=0"
 ACCOUNTS_FILE="accounts.txt"
 SIDS_FILE="sids.txt"
 DEAD_FILE="dead.txt"
-ACCOUNT_SERVER="154.221.18.62"
+ACCOUNT_SERVER="服务器地址"
 HMAC="EAFYAPUENJYh0djc2jOc0O40ZKbRy9VUz5ru+62VeNrScgCkKO9dncbNh+ysqg4ljMAhmxvOPjYcqXRN0++dHEo7+ELWzJx1qfri7kuqz+iSirnpYRSsn8MDUDEv6z6j"
 
 

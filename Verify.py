@@ -26,7 +26,7 @@ target_seconds = 5 * 60
 class Verify():
     def __init__(self):
         try:
-            self.host='154.221.18.62:10080'
+            self.host='服务器地址:10080'
             self.config=function.jsonfromfile('config.txt')
             if 'verify_host' in self.config:
                 self.host=self.config['verify_host']
@@ -153,7 +153,7 @@ class Verify():
                 index=2
             if self.port>=30001 and self.port<=30050:
                 index=3
-            url=f'http://154.221.18.62:30001/update?account_index={index}&padName={self.port}'
+            url=f'http://服务器地址:30001/update?account_index={index}&padName={self.port}'
             print(url)
             res=requests.get(url=url,timeout=10)
             if res!=None:
